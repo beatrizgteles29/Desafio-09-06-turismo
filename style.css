@@ -1,0 +1,62 @@
+body{
+    padding-top:70px;
+}
+
+.banner{
+    background: SteelBlue;
+    color: darkblue;
+    padding:80px 20px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.destaque{
+    transition:0.3s;
+    padding:20px;
+}
+
+.destaque:hover{
+    transform:translateY(-10px);
+}
+
+#topo{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    display:none;
+}
+
+.dark-mode{
+    background:#121212;
+    color:white;
+}
+
+.dark-mode .card{
+    background:#222;
+    color:white;
+}
+
+.dark-mode .navbar{
+    background:black !important;
+}
+
+@media(max-width:768px){
+
+    .banner{
+        background: deepSkyBlue;
+        padding:80px 10px;
+        text-align:center;
+    }
+
+    .banner h1{
+        font-size:2rem;
+    }
+}
